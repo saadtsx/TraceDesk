@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TraceDesk · Product support</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:940px;padding:0 5% 4rem;background:#f8f7f1;color:#182f29;font:16px/1.5 system-ui}
+header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0;border-bottom:1px solid #bdc9be}header b{font:700 24px Georgia;letter-spacing:-1px}header b:before{content:"◩";color:#c44723;margin-right:9px}
+a,button{color:#176049;text-underline-offset:4px}small,footer,label,summary{font:13px/1.6 monospace}
+h1,h2{font:normal clamp(36px,5vw,55px)/1.1 Georgia;letter-spacing:-.04em;margin:52px 0 10px}
+h2{font-size:28px;margin:0}p{margin:0 0 24px}form{display:grid;grid-template-columns:100px 1fr auto;gap:12px;align-items:end}
+input,button{font:inherit}input{display:block;width:100%;font:16px system-ui;margin-top:6px;padding:13px;border:1px solid #879f95;background:white;border-radius:5px;color:inherit}
+button,summary{cursor:pointer}button{background:none;border:none;padding:0;text-decoration:underline;text-underline-offset:4px}
+#go{background:#164c3b;color:white;padding:13px 21px;border-radius:5px;text-decoration:none}button:hover,a:hover{opacity:.75}
+#examples{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin:15px 0 30px}
+article{background:#fff;border:1px solid #c9d2c9;border-top:4px solid #c44723;padding:24px;margin-bottom:28px;overflow-wrap:anywhere}
+strong{display:block;font:normal 32px Georgia;margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f2;padding:12px}summary{margin-top:16px}
+#history button{display:block;text-align:left;width:100%;border-bottom:1px solid #ccd2c9;text-decoration:none;padding:14px 0;overflow-wrap:anywhere}
+#status{color:#973b1e}footer{margin-top:40px;border-top:1px solid #bdc9be;border-bottom:none}
+@media(max-width:660px){form{grid-template-columns:1fr}h1{margin-top:32px}#examples{gap:12px}article{padding:16px}}
+</style>
+<header><b>TraceDesk</b><small>Product support / DummyJSON demo</small></header>
+<main><h1>Check a product policy.</h1>
+<p>Look up a customer’s question against the mock catalog. Check the source before you reply.</p>
+<form><label>Product ID<input id="sku" required value="2" type="number" min="1" max="999999"></label>
+<label>Question<input id="question" maxlength="240" required pattern=".*\S.*" value="How quickly will this ship?"></label>
+<button id="go" disabled>Look up →</button></form>
+<div id="examples">Try <button>Can I send this back?</button><button>Is there a warranty?</button><button>Where is my order?</button></div>
+<p id="status" role="status"></p>
+<article hidden aria-live="polite"><small id="stamp"></small><h2 id="title"></h2><p id="asked"></p>
+<strong id="answer"></strong><div class="line"><a id="source" target="_blank" rel="noopener">Open catalog record ↗</a><button id="copy">Copy finding</button></div>
+<details><summary id="field"></summary><pre></pre></details></article>
+<div class="line"><h2>Recent checks</h2><button id="clear">Clear history</button></div>
+<small>Last 20 on this browser. Use sample questions without personal details.</small>
+<div id="history"></div>
+</main>
+<footer><span>English · Five policy fields · Local classifier</span><a href="https://github.com/saadtsx/TraceDesk">Source &amp; test results ↗</a></footer>
+<script type="module" src="app.mjs"></script></html>

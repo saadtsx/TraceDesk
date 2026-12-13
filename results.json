@@ -1,0 +1,260 @@
+{
+  "correct": 30,
+  "total": 30,
+  "rows": [
+    {
+      "question": "Can I send this back?",
+      "expected": "returnPolicy",
+      "actual": "returnPolicy"
+    },
+    {
+      "question": "Do you allow returns?",
+      "expected": "returnPolicy",
+      "actual": "returnPolicy"
+    },
+    {
+      "question": "What is the return deadline?",
+      "expected": "returnPolicy",
+      "actual": "returnPolicy"
+    },
+    {
+      "question": "Can I get my money back?",
+      "expected": "returnPolicy",
+      "actual": "returnPolicy"
+    },
+    {
+      "question": "How quickly will this ship?",
+      "expected": "shippingInformation",
+      "actual": "shippingInformation"
+    },
+    {
+      "question": "How long before dispatch?",
+      "expected": "shippingInformation",
+      "actual": "shippingInformation"
+    },
+    {
+      "question": "What's the shipping time?",
+      "expected": "shippingInformation",
+      "actual": "shippingInformation"
+    },
+    {
+      "question": "When does this item ship out?",
+      "expected": "shippingInformation",
+      "actual": "shippingInformation"
+    },
+    {
+      "question": "Is there a warranty?",
+      "expected": "warrantyInformation",
+      "actual": "warrantyInformation"
+    },
+    {
+      "question": "How long is coverage?",
+      "expected": "warrantyInformation",
+      "actual": "warrantyInformation"
+    },
+    {
+      "question": "Does this come with a guarantee?",
+      "expected": "warrantyInformation",
+      "actual": "warrantyInformation"
+    },
+    {
+      "question": "What is the warranty length?",
+      "expected": "warrantyInformation",
+      "actual": "warrantyInformation"
+    },
+    {
+      "question": "What's the minimum order?",
+      "expected": "minimumOrderQuantity",
+      "actual": "minimumOrderQuantity"
+    },
+    {
+      "question": "What's the smallest batch?",
+      "expected": "minimumOrderQuantity",
+      "actual": "minimumOrderQuantity"
+    },
+    {
+      "question": "How many units must I buy?",
+      "expected": "minimumOrderQuantity",
+      "actual": "minimumOrderQuantity"
+    },
+    {
+      "question": "Is there a purchase minimum?",
+      "expected": "minimumOrderQuantity",
+      "actual": "minimumOrderQuantity"
+    },
+    {
+      "question": "Is this available today?",
+      "expected": "availabilityStatus",
+      "actual": "availabilityStatus"
+    },
+    {
+      "question": "Do you have this in stock?",
+      "expected": "availabilityStatus",
+      "actual": "availabilityStatus"
+    },
+    {
+      "question": "Is it sold out already?",
+      "expected": "availabilityStatus",
+      "actual": "availabilityStatus"
+    },
+    {
+      "question": "Can I check availability?",
+      "expected": "availabilityStatus",
+      "actual": "availabilityStatus"
+    },
+    {
+      "question": "My refund is pending",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "Is shipping free?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "Track my shipment",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "When will it arrive?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "What colors are there?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "Is the warranty transferable?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "Do you ship to Goa?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "Shipping and returns?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "How heavy is it?",
+      "expected": "review",
+      "actual": "review"
+    },
+    {
+      "question": "Where is my package?",
+      "expected": "review",
+      "actual": "review"
+    }
+  ],
+  "runs": [
+    {
+      "question": "Can I send this back?",
+      "product": {
+        "id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "returnPolicy": "No return policy",
+        "shippingInformation": "Ships in 3-5 business days",
+        "warrantyInformation": "1 week warranty",
+        "availabilityStatus": "In Stock",
+        "minimumOrderQuantity": 48
+      },
+      "url": "https://dummyjson.com/products/1",
+      "at": "2026-12-13T14:00:40.499Z",
+      "elapsedMs": 548,
+      "field": "returnPolicy",
+      "answer": "No return policy"
+    },
+    {
+      "question": "How quickly will this ship?",
+      "product": {
+        "id": 2,
+        "title": "Eyeshadow Palette with Mirror",
+        "returnPolicy": "7 days return policy",
+        "shippingInformation": "Ships in 2 weeks",
+        "warrantyInformation": "1 year warranty",
+        "availabilityStatus": "In Stock",
+        "minimumOrderQuantity": 20
+      },
+      "url": "https://dummyjson.com/products/2",
+      "at": "2026-12-13T14:00:40.680Z",
+      "elapsedMs": 179,
+      "field": "shippingInformation",
+      "answer": "Ships in 2 weeks"
+    },
+    {
+      "question": "Is there a warranty?",
+      "product": {
+        "id": 3,
+        "title": "Powder Canister",
+        "returnPolicy": "No return policy",
+        "shippingInformation": "Ships in 1-2 business days",
+        "warrantyInformation": "3 months warranty",
+        "availabilityStatus": "In Stock",
+        "minimumOrderQuantity": 22
+      },
+      "url": "https://dummyjson.com/products/3",
+      "at": "2026-12-13T14:00:40.871Z",
+      "elapsedMs": 191,
+      "field": "warrantyInformation",
+      "answer": "3 months warranty"
+    },
+    {
+      "question": "What's the minimum order?",
+      "product": {
+        "id": 4,
+        "title": "Red Lipstick",
+        "returnPolicy": "7 days return policy",
+        "shippingInformation": "Ships in 1 week",
+        "warrantyInformation": "3 year warranty",
+        "availabilityStatus": "In Stock",
+        "minimumOrderQuantity": 40
+      },
+      "url": "https://dummyjson.com/products/4",
+      "at": "2026-12-13T14:00:41.071Z",
+      "elapsedMs": 200,
+      "field": "minimumOrderQuantity",
+      "answer": "40 units"
+    },
+    {
+      "question": "Is this available today?",
+      "product": {
+        "id": 5,
+        "title": "Red Nail Polish",
+        "returnPolicy": "No return policy",
+        "shippingInformation": "Ships overnight",
+        "warrantyInformation": "1 month warranty",
+        "availabilityStatus": "In Stock",
+        "minimumOrderQuantity": 22
+      },
+      "url": "https://dummyjson.com/products/5",
+      "at": "2026-12-13T14:00:41.283Z",
+      "elapsedMs": 213,
+      "field": "availabilityStatus",
+      "answer": "In Stock"
+    },
+    {
+      "question": "My refund is pending",
+      "product": {
+        "id": 6,
+        "title": "Calvin Klein CK One",
+        "returnPolicy": "90 days return policy",
+        "shippingInformation": "Ships overnight",
+        "warrantyInformation": "1 week warranty",
+        "availabilityStatus": "In Stock",
+        "minimumOrderQuantity": 9
+      },
+      "url": "https://dummyjson.com/products/6",
+      "at": "2026-12-13T14:00:41.484Z",
+      "elapsedMs": 200,
+      "field": "review",
+      "answer": "Check with support. Try one question about dispatch, returns, warranty, availability or minimum order."
+    }
+  ]
+}
